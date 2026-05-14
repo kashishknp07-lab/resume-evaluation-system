@@ -1,3 +1,72 @@
+# 🤖 Resume Evaluation and Grading System
+
+![Python](https://img.shields.io/badge/Python-3.10-blue)
+![Flask](https://img.shields.io/badge/Flask-Web%20Framework-black)
+![Machine Learning](https://img.shields.io/badge/Machine-Learning-green)
+![NLP](https://img.shields.io/badge/NLP-AI-orange)
+
+An AI-powered Resume Evaluation and Grading System built using Python, Flask, NLP, and Machine Learning techniques.
+
+This system analyzes resumes, extracts skills, compares them with job descriptions, and generates intelligent evaluation scores with improvement suggestions.
+
+---
+
+# 🚀 Features
+
+✅ Resume Parsing and Text Extraction  
+✅ Skill Extraction using NLP  
+✅ Resume Scoring System  
+✅ Job Description Matching  
+✅ TF-IDF & Cosine Similarity  
+✅ AI-based Resume Evaluation  
+✅ PDF Report Generation  
+✅ Flask-based Web Interface  
+✅ Clean and Responsive UI  
+
+---
+
+# 🛠️ Tech Stack
+
+## Frontend
+- HTML
+- CSS
+- JavaScript
+- Bootstrap
+
+## Backend
+- Python
+- Flask
+
+## AI / ML / NLP
+- NLTK
+- Scikit-learn
+- TF-IDF
+- Cosine Similarity
+
+## Database
+- SQLite
+
+---
+
+# 📂 Project Structure
+
+```bash
+resume-evaluation-system/
+│
+├── app.py
+├── db.py
+├── requirements.txt
+├── README.md
+│
+├── static/
+├── templates/
+├── uploads/
+├── reports/
+└── utils/
+```
+
+---
+
 # ⚡ Quick Start
 
 ## 1️⃣ Open Project Folder in CMD
@@ -58,8 +127,69 @@ python app.py
 
 # 🚀 Application Started Successfully
 
-Now open browser and run:
+Open browser and run:
 
 ```bash
 http://127.0.0.1:5000
 ```
+
+---
+
+# 🧠 How It Works
+
+- User uploads resume
+- Resume text is extracted
+- NLP processes the content
+- Skills are identified
+- Resume is matched with job description
+- AI generates score and suggestions
+- Final evaluation report is displayed
+
+---
+
+# 📊 Machine Learning Concepts Used
+
+- Natural Language Processing (NLP)
+- TF-IDF Vectorization
+- Cosine Similarity
+- Text Preprocessing
+- Tokenization
+- Lemmatization
+
+---
+
+# 📸 Screenshots
+
+## Home Page
+
+(Add Screenshot Here)
+
+## Resume Upload
+
+(Add Screenshot Here)
+
+## Evaluation Result
+
+(Add Screenshot Here)
+
+---
+
+# 🔮 Future Improvements
+
+- ATS Compatibility Checker
+- BERT Integration
+- Resume Recommendation System
+- Multi-language Support
+- AI Interview Preparation
+
+---
+
+# 👨‍💻 Developer
+
+Developed by **Kashish Saxena**
+
+---
+
+# ⭐ Support
+
+If you like this project, give it a ⭐ on GitHub.
