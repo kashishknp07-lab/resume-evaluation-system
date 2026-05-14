@@ -1,0 +1,65 @@
+# ⚡ Quick Start
+
+## 1️⃣ Open Project Folder in CMD
+
+```bash
+Open project folder in CMD
+```
+
+---
+
+## 2️⃣ Create Virtual Environment
+
+```bash
+python -m venv venv
+```
+
+---
+
+## 3️⃣ Activate Virtual Environment
+
+### Windows
+
+```bash
+venv\Scripts\activate
+```
+
+### Linux / Mac
+
+```bash
+source venv/bin/activate
+```
+
+---
+
+## 4️⃣ Install Requirements
+
+```bash
+pip install -r requirements.txt
+```
+
+---
+
+## 5️⃣ Run Database File
+
+```bash
+python db.py
+```
+
+---
+
+## 6️⃣ Run Application
+
+```bash
+python app.py
+```
+
+---
+
+# 🚀 Application Started Successfully
+
+Now open browser and run:
+
+```bash
+http://127.0.0.1:5000
+```
